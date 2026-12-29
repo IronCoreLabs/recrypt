@@ -18,7 +18,7 @@ lazy val noPublish = Seq(
 lazy val coreDependencies = Seq(
   "org.typelevel" %% "spire"       % "0.18.0",
   "org.scodec"    %% "scodec-bits" % "1.2.5",
-  "org.typelevel" %% "cats-effect" % "3.7.1"
+  "org.typelevel" %% "cats-effect" % "3.7.2"
 )
 
 lazy val testDependencies = Seq(
